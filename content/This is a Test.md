@@ -1,6 +1,6 @@
 ---
-title:
-draft: true
+title: This is a Test
+draft: false
 tags:
 ---
 No need to be alarmed. This is a standard test of Obsidian.
