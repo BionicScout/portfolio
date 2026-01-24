@@ -18,8 +18,6 @@ linkes:
 <!-- ^ Drag your best horizontal screenshot / key art here as a banner (resize with |banner or |700) -->
 
 ## Gallery
-> Drag & drop screenshots, gifs, trailer stills here.  
-> Use Obsidian's image embedding with alt text or captions.
 
 ![[Interias Epoch - Box.png]]
 ![[Interias Epoch - Flying.png]]
@@ -29,60 +27,16 @@ linkes:
 ![[Interias Epoch - Path.png]]
 ![[Interias Epoch - Statue.png]]
 
-
-
-
 ## My Contributions / What I Did
-
-- **Role(s)**: Solo dev / Programmer & Designer / Artist & Sound / etc.
-- **Core programming**: Player controller, state machines, procedural generation, dialogue system, save/load, etc.
-- **Gameplay systems** designed & implemented:
-  - Inventory & crafting
-  - Combat / rhythm mechanics
-  - Puzzle logic
-  - etc.
-- **Art / Assets**:
-  - Pixel art sprites / 3D models / UI icons
-  - Particle effects / shaders
-- **Audio**:
-  - Sound effects creation/implementation
-  - Music composition or integration
-- **Other**:
-  - Level design (X levels)
-  - Playtesting coordination
-  - Steam/itch page setup & marketing
-
+- Handmade Data-Driven AI  
+- Custom Gravity Navigation Mesh  
+- Combat Manager (which facilitates communication between the AI)  
+- Dynamic Enemy Combos and weakness  
+- Custom force component for different gravities
 ## Description
-
-<!-- Write 3–6 sentences here. Keep it punchy and engaging – like a store page blurb. -->
-
-One-sentence hook.
-
-More detail about core loop, unique selling point, mood/atmosphere, target playtime, inspirations.
-
-Technical highlights if relevant (e.g. "Built with custom ECS in Godot", "Procedural levels with Perlin + handcrafted rooms").
+An action-puzzle game set in your character's mind to free them from the clutches of time. The player has to overcome gravity changes, light and block puzzles, and combo intense combat.
 
 ## Links & Where to Play
+- **Play the game**: [Inertia's Epoch on itch.io]([https://yourname.itch.io/game-slug](https://bionic-scout.itch.io/inertias-epoch))
 
-- **Play the game**: [Game Name on itch.io](https://yourname.itch.io/game-slug)
-- **Steam page**: [Coming soon / Wishlist here](https://store.steampowered.com/app/XXXXXX/)
-- **Devlog / Post-mortem**: [[Devlog - Game Name]] or external blog
-- **Source code** (if open): [GitHub repo](https://github.com/...)
-- **Trailer**: [YouTube](https://youtu.be/...)
 
-## Additional Sections (optional – add as needed)
-
-### Tech Stack Deep Dive
-- Language: C# / GDScript / etc.
-- Key plugins/packages: DOTween, PlayFab, etc.
-
-### Lessons Learned
-- What went well
-- Biggest challenges
-- What I'd do differently
-
-### Related Notes
-- [[Game Design Document - Game Name]]
-- [[Assets - Game Name]]
-- [[Post-mortem - Game Name]]
-- [[Marketing Plan - Game Name]]
