@@ -13,9 +13,8 @@ linkes:
 ---
 
 # Inertia's Epoch
-
-![[game-screenshot-1.png|banner]]
-<!-- ^ Drag your best horizontal screenshot / key art here as a banner (resize with |banner or |700) -->
+## Description
+An action-puzzle game set in your character's mind to free them from the clutches of time. The player has to overcome gravity changes, light and block puzzles, and combo intense combat.
 
 ## Gallery
 
@@ -33,8 +32,7 @@ linkes:
 - Combat Manager (which facilitates communication between the AI)  
 - Dynamic Enemy Combos and weakness  
 - Custom force component for different gravities
-## Description
-An action-puzzle game set in your character's mind to free them from the clutches of time. The player has to overcome gravity changes, light and block puzzles, and combo intense combat.
+
 
 ## Links & Where to Play
 - **Play the game**: [Inertia's Epoch on itch.io]([https://yourname.itch.io/game-slug](https://bionic-scout.itch.io/inertias-epoch))
