@@ -18,12 +18,12 @@ An action-puzzle game set in your character's mind to free them from the clutche
 
 ## Gallery
 
-![[Interias Epoch - Box.png]]
+![[Interias Epoch - Box.png]] 
 ![[Interias Epoch - Flying.png]]
 ![[Interias Epoch - Hall.png]]
-![[Interias Epoch - Laser Beam 1.png]]
+![[Interias Epoch - Laser Beam 1.png]] 
 ![[Interias Epoch - Laser Beam 2.png]]
-![[Interias Epoch - Path.png]]
+![[Interias Epoch - Path.png]] 
 ![[Interias Epoch - Statue.png]]
 
 ## My Contributions / What I Did
