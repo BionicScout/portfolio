@@ -11,7 +11,6 @@ release date:
 linkes:
   - "[itch.io](https://bionic-scout.itch.io/inertias-epoch)"
 cssclasses:
-  - imagegallery
 imagegallery: true
 ---
 
@@ -27,6 +26,16 @@ An action-puzzle game set in your character's mind to free them from the clutche
 - Custom force component for different gravities
 
 ## Gallery
+
+| ![[Interias Epoch - Path.png]]         | ![[Interias Epoch - Box.png]]    |
+| -------------------------------------- | -------------------------------- |
+| ![[Interias Epoch - Laser Beam 1.png]] | ![[Interias Epoch - Hall.png]]   |
+| ![[Interias Epoch - Statue.png]]       | ![[Interias Epoch - Flying.png]] |
+
+
+
+
+
 ![[Interias Epoch - Path.png]] 
 ![[Interias Epoch - Box.png]] 
 
