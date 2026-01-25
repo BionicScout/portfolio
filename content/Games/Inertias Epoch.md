@@ -10,6 +10,8 @@ dev time: 8 months
 release date:
 linkes:
   - "[itch.io](https://bionic-scout.itch.io/inertias-epoch)"
+cssclasses:
+  - imagegallery
 ---
 
 # Inertia's Epoch
@@ -17,14 +19,14 @@ linkes:
 An action-puzzle game set in your character's mind to free them from the clutches of time. The player has to overcome gravity changes, light and block puzzles, and combo intense combat.
 
 ## Gallery
-
-![[Interias Epoch - Box.png]] 
-![[Interias Epoch - Flying.png]]
-![[Interias Epoch - Hall.png]]
-![[Interias Epoch - Laser Beam 1.png]] 
-![[Interias Epoch - Laser Beam 2.png]]
 ![[Interias Epoch - Path.png]] 
+![[Interias Epoch - Box.png]] 
+
+![[Interias Epoch - Laser Beam 1.png]] 
+![[Interias Epoch - Hall.png]]
+
 ![[Interias Epoch - Statue.png]]
+![[Interias Epoch - Flying.png]]
 
 ## My Contributions / What I Did
 - Handmade Data-Driven AI  
@@ -35,6 +37,6 @@ An action-puzzle game set in your character's mind to free them from the clutche
 
 
 ## Links & Where to Play
-- **Play the game**: [Inertia's Epoch on itch.io]([https://yourname.itch.io/game-slug](https://bionic-scout.itch.io/inertias-epoch))
+- **Play the game**: [itch.io]([https://yourname.itch.io/game-slug](https://bionic-scout.itch.io/inertias-epoch))
 
 
